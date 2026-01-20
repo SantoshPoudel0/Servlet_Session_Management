@@ -13,8 +13,9 @@
 
 <h3>Welcome: <%= name %></h3>
 
-<a href="home.jsp">Home</a>
-<a href="profile.jsp">Profile</a>
-<a href="about-us.jsp">About Us</a>
-</body>
+<a href="home.jsp">Home</a> &nbsp;&nbsp;
+<a href="profile.jsp">Profile</a>  &nbsp;&nbsp;
+<a href="about-us.jsp">About Us</a>  &nbsp;&nbsp;
+<a href="logout">Logout</a>  &nbsp;&nbsp;
+</body> 
 </html>
